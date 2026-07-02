@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Make</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-pink-50 min-h-screen">
+
+<header class="bg-pink-200 shadow-lg">
+
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <div>
+
+            <h1 class="text-4xl font-bold text-pink-600">
+                💄 Bella Make
+            </h1>
+
+            <p class="text-pink-700">
+                Sua beleza começa aqui ✨
+            </p>
+
+        </div>
+
+        <button onclick="mostrarCarrinho()" class="flex items-center gap-3 text-2xl text-pink-600">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <span id="contador"
+                class="bg-pink-500 text-white text-xs rounded-full px-2 py-1">
+                0
+            </span>
+
+        </button>
+
+    </div>
+
+</header>
+
+<main class="max-w-6xl mx-auto px-6 py-8">
+
+    <input
+        id="busca"
+        type="text"
+        placeholder="🔍 Buscar maquiagem..."
+        class="w-full p-4 border rounded-3xl mb-8 text-lg focus:outline-none focus:border-pink-500"
+        onkeyup="filtrarProdutos()">
+
+    <div
+        id="grid-produtos"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
